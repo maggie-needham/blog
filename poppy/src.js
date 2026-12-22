@@ -61,7 +61,7 @@ function content(input) {
             content.appendChild(link2)
             const link3 = document.createElement("a");
             link3.href = "https://www.columbiaspectator.com/arts-and-culture/2025/10/27/anthropology-department-hosts-screening-of-free-leonard-peltier-for-indigenous-peoples-day/"
-            link3.textContent = "\n]nAnthropology department hosts screening of ‘Free Leonard Peltier’ for Indigenous Peoples’ Day"
+            link3.textContent = "\n\nAnthropology department hosts screening of Free Leonard Peltier for Indigenous Peoples Day"
             content.appendChild(link3)
         }
     }
