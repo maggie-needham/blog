@@ -8,7 +8,8 @@ function lifeCycle() {
     if (beingborn) {
         // start the counting 
         count = 1 
-         // set an interval 
+        egg.classList.add('is-animating');
+         // set an interval
         const intervalId = setInterval(() => {
             // increase the counter 
             count++;
@@ -19,12 +20,14 @@ function lifeCycle() {
                 // stop the whole situation 
                 clearInterval(intervalId); 
                 beingborn = false;
+                egg.classList.remove('is-animating');
             }
         }, 50);
     }
     else {
     // start the counting 
         count = 53
+        egg.classList.add('is-animating');
         // set an interval 
         const intervalId = setInterval(() => {
             // decrease the counter 
@@ -36,6 +39,7 @@ function lifeCycle() {
                 // stop the whole situation 
                 clearInterval(intervalId); 
                 beingborn = true;
+               egg.classList.remove('is-animating');
             }
         }, 50);
     }
