@@ -52,6 +52,7 @@ button {
     margin-top: 20px;
     font-family: 'button';
     font-size: 16px;
+    color: red;
 }
 
 @font-face {
@@ -61,7 +62,7 @@ button {
 
 @font-face {
     font-family: 'button';
-    src: url("./fonts/babel.ttf")
+    src: url("../fonts/BabelSans.woff2")
 }
 
 @media (max-width: 768px) {
