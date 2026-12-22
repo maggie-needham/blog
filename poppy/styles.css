@@ -62,7 +62,7 @@ button {
 
 @font-face {
     font-family: 'button';
-    src: url("../fonts/BabelSans.woff2")
+    src: url("./fonts/babel.ttf");
 }
 
 @media (max-width: 768px) {
