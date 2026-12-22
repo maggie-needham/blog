@@ -39,7 +39,6 @@ button {
     border-color: black;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
     transition: box-shadow 0.2s ease, transform 0.2s ease;
-    color: red;
 }
 
 .menu {
@@ -53,7 +52,6 @@ button {
     margin-top: 20px;
     font-family: 'button';
     font-size: 16px;
-    color: hotpink;
 }
 
 @font-face {
