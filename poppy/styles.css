@@ -39,7 +39,7 @@ button {
     border-color: black;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
     transition: box-shadow 0.2s ease, transform 0.2s ease;
-    color: hotpink;
+    color: red;
 }
 
 .menu {
@@ -63,5 +63,5 @@ button {
 
 @font-face {
     font-family: 'button';
-    src: url("./poppy/fonts/babel/babel.ttf")
+    src: url("./poppy/fonts/babel.ttf")
 }
