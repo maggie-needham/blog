@@ -1,0 +1,60 @@
+body {
+    display: grid; 
+    place-items: center;
+    height: 60vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.center {
+    display: grid;
+    width: 400px;
+    height: 200px;
+    place-items: center;
+    font-family: 'poppy';
+    font-size: 3rem;
+    white-space: pre-line;
+    background-color: #e52b79;
+}
+
+
+.egg {
+    margin-top: 10px;
+    width: 200px;
+    height: 300px;
+}
+
+button {
+    font-family: 'button';
+    margin-right: 20px;
+    margin-left: 20px;
+    font-size: 1rem;
+    /* padding: 5px; */
+    background-color: white;
+    border-color: black;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.menu {
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-around;
+}
+
+.content {
+    text-align: left;
+    margin-top: 20px;
+    font-family: 'button';
+    font-size: 16px;
+}
+
+@font-face {
+    font-family: 'poppy';
+    src: url("./fonts/DRUNKFONTS-Regular.otf");
+}
+
+@font-face {
+    font-family: 'button';
+    src: url("./fonts/babel_sans/BabelSans.ttf")
+}
