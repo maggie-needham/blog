@@ -52,7 +52,7 @@ button {
     margin-top: 20px;
     font-family: 'button';
     font-size: 16px;
-    color: blue;
+    color: yellow;
 }
 
 @font-face {
@@ -62,7 +62,7 @@ button {
 
 @font-face {
     font-family: 'button';
-    src: url("https://maggiesblog.xyz/poppy/fonts/babel.ttf") format('truetype');
+    src: url("./../fonts/BabelSans.woff2") format('truetype');
 }
 
 @media (max-width: 768px) {
