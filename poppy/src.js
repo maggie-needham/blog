@@ -22,7 +22,7 @@ function lifeCycle() {
                 beingborn = false;
                 egg.classList.remove('is-animating');
             }
-        }, 50);
+        }, 100);
     }
     else {
     // start the counting 
@@ -41,7 +41,7 @@ function lifeCycle() {
                 beingborn = true;
                egg.classList.remove('is-animating');
             }
-        }, 50);
+        }, 100);
     }
 }
 
