@@ -62,7 +62,7 @@ button {
 
 @font-face {
     font-family: 'button';
-    src: url("./../fonts/BabelSans.woff2") format('truetype');
+    src: url("maggiesblog.xyz/fonts/BabelSans.woff2");
 }
 
 @media (max-width: 768px) {
